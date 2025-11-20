@@ -1,9 +1,9 @@
-# base.py
-from playsound import playsound
-import os
+# # base.py
+# from playsound import playsound
+# import os
 
-# Полный путь к файлу
-file_path = r"C:\Users\user\OneDrive\Рабочий стол\python\sound\alfa-boegolovka.mp3"
+# # Полный путь к файлу
+# file_path = r"C:\Users\user\OneDrive\Рабочий стол\python\sound\alfa-boegolovka.mp3"
 # типы данных; int, float, str, bool, list, tuple, dict, set
 # числа 24 и 3.14 являются примерами типов int и float соответственно
 # текст "Hello, World!" является примером типа str 
@@ -45,27 +45,41 @@ file_path = r"C:\Users\user\OneDrive\Рабочий стол\python\sound\alfa-b
 
 
 
-q = int(input("Введите ваше число "))
-w = input("Введите ваш знак ")
-y = int(input("Введите ваше второе число "))
+# q = int(input("Введите ваше число "))
+# w = input("Введите ваш знак ")
+# y = int(input("Введите ваше второе число "))
 
-if w=="-":
-    print(q - y)
-elif w=="+":
-    print(q + y)
-elif w=="*":
-    print(q * y)
-elif w=='/':
-    if y==0:
-        print("Что ты наделал ")
-        playsound(file_path)
-    else:
-        print(q / y)
-elif w=="**":
-    print(q ** y)
-elif w=="//":
-    print(q // y)
-elif w=="%":
-    print(q % y)
-else:
-    print("Мне не известен этот знак")
+# if w=="-":
+#     print(q - y)
+# elif w=="+":
+#     print(q + y)
+# elif w=="*":
+#     print(q * y)
+# elif w=='/':
+#     if y==0:
+#         print("Что ты наделал ")
+#         playsound(file_path)
+#     else:
+#         print(q / y)
+# elif w=="**":
+#     print(q ** y)
+# elif w=="//":
+#     print(q // y)
+# elif w=="%":
+#     print(q % y)
+# else:
+#     print("Мне не известен этот знак")
+
+
+N = int(input("N: "))
+K = int(input("K: "))
+
+people = list(range(1, N + 1))
+order = []
+i = 0
+
+while people:
+    i = (i + K - 1) % len(people)
+    order.append(people.pop(i))
+
+print(order)
